@@ -1,24 +1,24 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 :root {
-    --color-bg: #14111c;
-    --color-surface: #1e1a2b;
-    --color-surface-raised: #2a2439;
-    --color-border: #3d3552;
+    --color-bg: #f4f1e8;
+    --color-surface: #fffdf7;
+    --color-surface-raised: #f0eadb;
+    --color-border: #c8bda6;
 
-    --color-text: #ece8f5;
-    --color-text-muted: #9a94ad;
+    --color-text: #252333;
+    --color-text-muted: #625f6d;
 
-    --color-primary: #e63946;
-    --color-primary-hover: #ff5a66;
-    --color-secondary: #8b5cf6;
-    --color-secondary-hover: #a78bfa;
-    --color-accent: #ff8c1a;
+    --color-primary: #f1a0a8;
+    --color-primary-hover: #f6b7bd;
+    --color-secondary: #5e3a9e;
+    --color-secondary-hover: #4b2d80;
+    --color-accent: #9a4f00;
 
-    --color-success: #3ddc84;
-    --color-warning: #ffc233;
-    --color-danger: #d62839;
-    --color-info: #4cc9f0;
+    --color-success: #187a45;
+    --color-warning: #805400;
+    --color-danger: #b42335;
+    --color-info: #006b8f;
 }
 
 * {
